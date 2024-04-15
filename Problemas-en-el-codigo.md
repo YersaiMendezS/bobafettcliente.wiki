@@ -1,0 +1,2 @@
+Mientras se realizaba la autenticacion del usuario, enfrentamos varios problemas para que funcionara pero al final se hace la referencia al auth en firebase.js 
+Con un import y un this para traer dicho import
